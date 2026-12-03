@@ -3,62 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PROJECT_HUB // ABSENT_SERVICES</title>
+    <title>Absent Services // Project Network</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 
     <!-- Primary Meta Tags & SEO -->
-    <meta name="title" content="PROJECT_HUB // ABSENT_SERVICES">
-    <meta name="description" content="Explore open-source software, custom Discord bots, web interfaces, Old School RuneScape (OSRS) tools, and community networks by Absent Services.">
+    <meta name="title" content="Absent Services // Project Network">
+    <meta name="description" content="Open-source tooling, Discord infrastructure and dedicated game servers, engineered and maintained in the dark.">
     <meta name="keywords" content="Absent Services, Discord Bots, OSRS Tools, RuneLite Plugins, Open Source, Software Development, Project Hub">
     <meta name="author" content="Absent Services">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://absentservices.github.io">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://absentservices.github.io">
-    <meta property="og:title" content="PROJECT_HUB // ABSENT_SERVICES">
-    <meta property="og:description" content="Explore open-source software, custom Discord bots, web interfaces, Old School RuneScape (OSRS) tools, and community networks by Absent Services.">
-    <meta property="og:image" content="https://absentservices.github.io/logo.png">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://absentservices.github.io">
-    <meta property="twitter:title" content="PROJECT_HUB // ABSENT_SERVICES">
-    <meta property="twitter:description" content="Explore open-source software, custom Discord bots, web interfaces, Old School RuneScape (OSRS) tools, and community networks by Absent Services.">
-    <meta property="twitter:image" content="https://absentservices.github.io/logo.png">
-
-    <!-- Favicon Links -->
     <link rel="icon" type="image/x-icon" href="logo.png">
     <link rel="icon" type="image/png" sizes="32x32" href="images/logo.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/logo.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/logo.png">
-
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body id="top">
+
+    <!-- Top Navigation Bar -->
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a href="#top" class="brand-mark">
+                <span class="brand-box">A</span>
+                <span>ABSENT/SERVICES</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#top" class="active">// HOME</a>
+                <a href="projects.html">/ PROJECTS</a>
+                <a href="discord.html">/ DISCORD</a>
+            </div>
+
+            <div class="topbar-right">
+                <button type="button" class="cmd-hint-btn" data-open-cmd title="Quick switcher (Press /)">[ / CMD ]</button>
+                <button type="button" class="sys-status" data-open-status>
+                    <span class="status-dot"></span>
+                    <span>SYS.STATUS // ONLINE</span>
+                </button>
+            </div>
+        </div>
+    </nav>
 
     <div class="container">
 
-        <header>
-            <h1 class="glitch" data-text="ABSENT SERVICES">ABSENT SERVICES</h1>
-            <div class="subtitle">DIRECTORY // <span>PROJECT_NETWORK</span></div>
+        <!-- Centered Hero Frame -->
+        <header class="hero-box">
+            <div class="hero-corner-status">
+                <span class="status-dot"></span>
+                <span>SYS.STATUS // ONLINE</span>
+            </div>
+
+            <div class="cmd-prompt">root@absent:~$ ./init</div>
+            <h1 class="hero-title">ABSENT SERVICES</h1>
+
+            <div class="hero-divider">
+                <span>DIRECTORY // PROJECT_NETWORK</span>
+            </div>
+
+            <p class="hero-lead">
+                Open-source tooling, Discord infrastructure and dedicated game servers, engineered and maintained in the dark.
+            </p>
+
+            <div class="hero-actions">
+                <a href="projects.html" class="btn btn-primary">[VIEW PROJECTS &gt;]</a>
+                <a href="discord.html" class="btn btn-secondary">[JOIN A NODE &gt;]</a>
+            </div>
         </header>
 
-        <!-- Projects Section -->
-        <section>
-            <div class="section-header">
-                <h2>Software &amp; Repositories</h2>
+        <!-- Stats Strip -->
+        <section class="stats-bar" aria-label="Network statistics">
+            <div class="stat-item">
+                <strong>10</strong>
+                <span>REPOSITORIES</span>
             </div>
-            <div class="grid">
+            <div class="stat-item">
+                <strong>03</strong>
+                <span>DISCORD NETWORKS</span>
+            </div>
+            <div class="stat-item">
+                <strong>01</strong>
+                <span>GAME SERVER</span>
+            </div>
+            <div class="stat-item">
+                <strong>24/7</strong>
+                <span>OPERATIONAL</span>
+            </div>
+        </section>
 
-                <a href="https://github.com/AbsentServices/UserTitleGenerator" class="cyber-card highlight" target="_blank" rel="noopener noreferrer">
+        <!-- Full-Width Terminal Card -->
+        <section class="terminal-card" aria-label="System terminal readout">
+            <div class="terminal-bar">
+                <div class="terminal-left">
+                    <span class="term-dots"><i></i><i></i><i></i></span>
+                    <span class="term-title">session.log</span>
+                </div>
+                <span class="term-tag">ENCRYPTED</span>
+            </div>
+            <div class="terminal-body">
+                <div class="term-line">
+                    <div class="term-cmd">$ whoami</div>
+                    <div class="term-out">absent.services — a developer &amp; infrastructure collective.</div>
+                </div>
+                <div class="term-line">
+                    <div class="term-cmd">$ cat stack.txt</div>
+                    <div class="term-out">discord.js &middot; runelite &middot; html/css &middot; node &middot; rust servers</div>
+                </div>
+                <div class="term-line">
+                    <div class="term-cmd">$ status</div>
+                    <div class="term-out term-ok">all systems nominal<span class="cursor">_</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Software & Repositories Section -->
+        <section id="projects" class="section-block">
+            <div class="section-header">
+                <h2><span class="sec-square"></span> SOFTWARE &amp; REPOSITORIES</h2>
+                <a href="projects.html" class="section-link">ALL PROJECTS &gt;</a>
+            </div>
+
+            <div class="grid grid-3">
+                <a href="https://github.com/AbsentServices/UserTitleGenerator" class="cyber-card" data-gh-repo="AbsentServices/UserTitleGenerator" target="_blank" rel="noopener noreferrer">
                     <div>
                         <div class="card-title">User Title Generator</div>
                         <div class="card-desc">Dynamic user title generation module for platform integration.</div>
+                        <div class="card-telemetry gh-stats">OPEN SOURCE · WEB MODULE</div>
                     </div>
                     <div class="card-meta">
                         <span class="tag">HTML</span>
@@ -66,83 +138,41 @@
                     </div>
                 </a>
 
-                <a href="https://github.com/AbsentServices/DiscordBotAuth" class="cyber-card" target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <div class="card-title">Discord Bot Auth</div>
-                        <div class="card-desc">A clean, modern web interface and authentication pipeline for Discord bot integrations.</div>
-                    </div>
-                    <div class="card-meta">
-                        <span class="tag">HTML</span>
-                        <span class="action">EXECUTE &gt;</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/AbsentServices/DiscordJsBot" class="cyber-card highlight" target="_blank" rel="noopener noreferrer">
+                <a href="https://github.com/AbsentServices/DiscordJsBot" class="cyber-card" data-gh-repo="AbsentServices/DiscordJsBot" target="_blank" rel="noopener noreferrer">
                     <div>
                         <div class="card-title">DiscordJsBot</div>
                         <div class="card-desc">Customized instance implementation of Discord.js architecture.</div>
+                        <div class="card-telemetry gh-stats">OPEN SOURCE · DISCORD.JS</div>
                     </div>
                     <div class="card-meta">
-                        <span class="tag">Discord BOT</span>
+                        <span class="tag">DISCORD BOT</span>
                         <span class="action">EXECUTE &gt;</span>
                     </div>
                 </a>
 
-                <a href="https://github.com/AbsentServices/OSRS-World-Tracker" class="cyber-card" target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <div class="card-title">OSRS World Tracker</div>
-                        <div class="card-desc">Real-time tracking system for Old School RuneLite server metrics.</div>
-                    </div>
-                    <div class="card-meta">
-                        <span class="tag">World TRACKER</span>
-                        <span class="action">EXECUTE &gt;</span>
-                    </div>
-                </a>
-
-                <a href="https://runelite.net/plugin-hub/show/clankickprotector" class="cyber-card highlight" target="_blank" rel="noopener noreferrer">
+                <a href="https://runelite.net/plugin-hub/show/clankickprotector" class="cyber-card" target="_blank" rel="noopener noreferrer">
                     <div>
                         <div class="card-title">Clan Kick Protector</div>
                         <div class="card-desc">Third-party RuneLite plugin providing safety protocol for clan management.</div>
+                        <div class="card-telemetry">PLUGIN HUB · OSRS UTILITY</div>
                     </div>
                     <div class="card-meta">
                         <span class="tag">RUNELITE PLUGIN</span>
                         <span class="action">INSTALL &gt;</span>
                     </div>
                 </a>
-
-                <a href="https://github.com/AbsentServices/Gatekeeper" class="cyber-card" target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <div class="card-title">Gatekeeper</div>
-                        <div class="card-desc">Discord bot for managing and monitoring server access.</div>
-                    </div>
-                    <div class="card-meta">
-                        <span class="tag">Discord Bot</span>
-                        <span class="action">EXECUTE &gt;</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/AbsentServices/HTML-Website" class="cyber-card" target="_blank" rel="noopener noreferrer">
-                    <div>
-                        <div class="card-title">HTML Website</div>
-                        <div class="card-desc">A clean, modern, dark-themed responsive website template built with Bootstrap 4, Font Awesome 5, and custom CSS. Designed specifically for gaming networks, Minecraft communities, digital marketplaces, and service platforms.</div>
-                    </div>
-                    <div class="card-meta">
-                        <span class="tag">HTML</span>
-                        <span class="action">EXECUTE &gt;</span>
-                    </div>
-                </a>
-
             </div>
         </section>
 
-        <!-- Discord Section -->
-        <section>
+        <!-- Featured Discord Networks Section -->
+        <section id="discord" class="section-block">
             <div class="section-header">
-                <h2>Discord Networks</h2>
+                <h2><span class="sec-square"></span> DISCORD NETWORKS</h2>
+                <a href="discord.html" class="section-link">ALL NETWORKS &gt;</a>
             </div>
-            <div class="grid">
 
-                <a href="https://discord.gg/SD5AsvPrZW" class="cyber-card highlight" target="_blank" rel="noopener noreferrer">
+            <div class="grid grid-3">
+                <a href="https://discord.gg/SD5AsvPrZW" class="cyber-card" target="_blank" rel="noopener noreferrer">
                     <div>
                         <div class="card-title">Absent Services</div>
                         <div class="card-desc">Absent Services Discord community.</div>
@@ -159,14 +189,14 @@
                         <div class="card-desc">Free, professionally engineered server design structure blueprints.</div>
                     </div>
                     <div class="card-meta">
-                        <span class="tag">Templates</span>
+                        <span class="tag">TEMPLATES</span>
                         <span class="action">JOIN NODE &gt;</span>
                     </div>
                 </a>
 
-                <a href="https://discord.gg/XvCGemhz46" class="cyber-card highlight" target="_blank" rel="noopener noreferrer">
+                <a href="https://discord.gg/XvCGemhz46" class="cyber-card" target="_blank" rel="noopener noreferrer">
                     <div>
-                        <div class="card-title">Blueprint | Scripts. Bots &amp; Templates</div>
+                        <div class="card-title">Blueprint | Scripts, Bots &amp; Templates</div>
                         <div class="card-desc">Community network dedicated to custom scripts, bots, and templates.</div>
                     </div>
                     <div class="card-meta">
@@ -174,36 +204,125 @@
                         <span class="action">JOIN NODE &gt;</span>
                     </div>
                 </a>
-
             </div>
         </section>
 
-        <!-- Game Servers Section -->
-        <section>
+        <!-- Dedicated Game Servers Section -->
+        <section id="servers" class="section-block">
             <div class="section-header">
-                <h2>Game Servers</h2>
+                <h2><span class="sec-square"></span> GAME SERVERS</h2>
+                <a href="discord.html#servers" class="section-link">SERVER DETAILS &gt;</a>
             </div>
-            <div class="grid">
 
-                <a href="https://discord.gg/9C2fqSHk/VbzCrNtYEx" class="cyber-card highlight" target="_blank" rel="noopener noreferrer">
+            <div class="grid grid-3">
+                <a href="discord.html#servers" class="cyber-card highlight">
                     <div>
                         <div class="card-title">Galaxy Rust Servers</div>
                         <div class="card-desc">Dedicated PvE environment for survival and architectural development in Rust.</div>
                     </div>
                     <div class="card-meta">
                         <span class="tag">PVE SERVER</span>
-                        <span class="action">CONNECT &gt;</span>
+                        <span class="action">INSPECT NODE &gt;</span>
                     </div>
                 </a>
-
             </div>
         </section>
 
-        <footer>
-            <p>ABSENT SERVICES // <span>ENCRYPTED CONNECTION</span> // ALL RIGHTS RESERVED</p>
+        <!-- Centered Plug-In Callout Banner -->
+        <section class="cta-banner">
+            <div class="cta-eyebrow">ACCESS GRANTED</div>
+            <h2>READY TO PLUG IN?</h2>
+            <p>Every project is open source. Every node is open to the right people. Pick a directory and start exploring.</p>
+            <div class="cta-buttons">
+                <a href="projects.html" class="btn btn-primary">ENTER PROJECTS</a>
+                <a href="discord.html" class="btn btn-secondary">ENTER DISCORD</a>
+            </div>
+        </section>
+
+        <!-- Structured Footer -->
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#top" class="brand-mark">
+                        <span class="brand-box">A</span>
+                        <span>ABSENT/SERVICES</span>
+                    </a>
+                    <p>Open-source tooling, Discord infrastructure and dedicated game servers, engineered and maintained in the dark.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>DIRECTORY</h3>
+                    <ul>
+                        <li><a href="#top">/ HOME</a></li>
+                        <li><a href="projects.html">/ PROJECTS</a></li>
+                        <li><a href="discord.html">/ DISCORD</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>NETWORK</h3>
+                    <ul>
+                        <li><a href="https://github.com/orgs/AbsentServices/repositories" target="_blank" rel="noopener noreferrer">/ GITHUB</a></li>
+                        <li><a href="https://discord.gg/SD5AsvPrZW" target="_blank" rel="noopener noreferrer">/ DISCORD</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; <span id="copyright-year">2026</span> <a href="#top" class="footer-brand-link">ABSENT SERVICES</a></span>
+                <span class="footer-status"><span class="status-dot"></span> ALL SYSTEMS NOMINAL</span>
+            </div>
         </footer>
 
     </div>
 
+    <!-- Command Switcher Modal -->
+    <div class="modal-backdrop" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick command switcher">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span>root@absent:~$ quick_jump</span>
+                <button type="button" class="modal-close" data-close-modal>[ESC]</button>
+            </div>
+            <div class="modal-body">
+                <div class="cmd-input-row">
+                    <span class="search-prefix">&gt;</span>
+                    <input type="text" id="cmd-input" placeholder="Type projects, discord, rust...">
+                </div>
+                <ul class="cmd-list" id="cmd-results"></ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Status Drawer Modal -->
+    <div class="modal-backdrop" id="status-modal" role="dialog" aria-modal="true" aria-label="System status readout">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span>SYS.STATUS // DIAGNOSTICS</span>
+                <button type="button" class="modal-close" data-close-modal>[ESC]</button>
+            </div>
+            <div class="modal-body">
+                <div class="status-rows">
+                    <div class="status-row">
+                        <span>GITHUB REPOSITORIES (07)</span>
+                        <span class="status-ok">NOMINAL</span>
+                    </div>
+                    <div class="status-row">
+                        <span>DISCORD COMMUNITY RELAYS (03)</span>
+                        <span class="status-ok">ONLINE</span>
+                    </div>
+                    <div class="status-row">
+                        <span>GALAXY RUST PVE NODE</span>
+                        <span class="status-ok">OPERATIONAL</span>
+                    </div>
+                    <div class="status-row">
+                        <span>RUNELITE PLUGIN HUB</span>
+                        <span class="status-ok">VERIFIED</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/network.js"></script>
 </body>
 </html>

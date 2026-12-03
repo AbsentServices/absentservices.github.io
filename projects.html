@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects // Absent Services</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <meta name="description" content="Software, bots and plugins built and maintained by Absent Services. Every repository is open — execute a card to open it on GitHub.">
+    <link rel="icon" type="image/x-icon" href="logo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+
+    <!-- Top Navigation Bar -->
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a href="index.html" class="brand-mark">
+                <span class="brand-box">A</span>
+                <span>ABSENT/SERVICES</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">/ HOME</a>
+                <a href="projects.html" class="active">// PROJECTS</a>
+                <a href="discord.html">/ DISCORD</a>
+            </div>
+
+            <div class="topbar-right">
+                <button type="button" class="menu-toggle-btn" data-toggle-menu aria-label="Toggle navigation menu">[ = MENU ]</button>
+                <button type="button" class="cmd-hint-btn" data-open-cmd title="Quick switcher (Press /)">[ / CMD ]</button>
+                <button type="button" class="sys-status" data-open-status>
+                    <span class="status-dot"></span>
+                    <span>SYS.STATUS // ONLINE</span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-drawer" id="mobile-drawer">
+            <a href="index.html">/ HOME</a>
+            <a href="projects.html" class="active">// PROJECTS</a>
+            <a href="discord.html">/ DISCORD</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- Page Header -->
+        <header class="projects-header">
+            <div class="projects-kicker">DIRECTORY // REPOSITORIES</div>
+            <div class="projects-title-row">
+                <h1>PROJECTS</h1>
+                <span class="projects-count" id="visible-count">07 ENTRIES</span>
+            </div>
+            <p class="projects-sub">
+                Software, bots and plugins built and maintained by Absent Services. Every repository is open &mdash; execute a card to open it on GitHub.
+            </p>
+
+            <!-- Category Filter, Sort & Search -->
+            <div class="controls-bar">
+                <div class="filter-group" role="group" aria-label="Filter projects">
+                    <button type="button" class="filter-btn active" data-filter="all">[ALL // 07]</button>
+                    <button type="button" class="filter-btn" data-filter="discord">[DISCORD BOTS // 02]</button>
+                    <button type="button" class="filter-btn" data-filter="osrs">[OSRS &amp; RUNELITE // 02]</button>
+                    <button type="button" class="filter-btn" data-filter="web">[WEB &amp; HTML // 03]</button>
+                </div>
+
+                <div class="right-controls">
+                    <select id="project-sort" class="sort-select" aria-label="Sort repositories">
+                        <option value="default">SORT: DEFAULT</option>
+                        <option value="az">SORT: A–Z</option>
+                        <option value="stars">SORT: STARS</option>
+                    </select>
+
+                    <label class="search-box" aria-label="Filter projects by keyword">
+                        <span class="search-prefix">$ grep</span>
+                        <input type="text" id="project-search" placeholder="filter by name or tag...">
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <!-- Repositories Grid -->
+        <section class="section-block">
+            <div class="grid grid-3" id="project-grid">
+                <div class="cyber-card highlight" data-index="0" data-title="User Title Generator" data-stars="0" data-category="web" data-gh-repo="AbsentServices/UserTitleGenerator">
+                    <div>
+                        <a href="https://github.com/AbsentServices/UserTitleGenerator" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">User Title Generator</a>
+                        <div class="card-desc">Dynamic user title generation module for platform integration.</div>
+                        <div class="card-telemetry gh-stats">GITHUB · WEB</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">HTML</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="User Title Generator" data-tag="HTML" data-desc="Dynamic user title generation module for platform integration." data-url="https://github.com/AbsentServices/UserTitleGenerator" data-cmd="git clone https://github.com/AbsentServices/UserTitleGenerator.git">INSPECT</button>
+                            <a href="https://github.com/AbsentServices/UserTitleGenerator" class="action" target="_blank" rel="noopener noreferrer">EXECUTE &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cyber-card" data-index="1" data-title="Discord Bot Auth" data-stars="0" data-category="web" data-gh-repo="AbsentServices/DiscordBotAuth">
+                    <div>
+                        <a href="https://github.com/AbsentServices/DiscordBotAuth" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">Discord Bot Auth</a>
+                        <div class="card-desc">A clean, modern web interface and authentication pipeline for Discord bot integrations.</div>
+                        <div class="card-telemetry gh-stats">GITHUB · AUTH UI</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">HTML</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="Discord Bot Auth" data-tag="HTML" data-desc="A clean, modern web interface and authentication pipeline for Discord bot integrations." data-url="https://github.com/AbsentServices/DiscordBotAuth" data-cmd="git clone https://github.com/AbsentServices/DiscordBotAuth.git">INSPECT</button>
+                            <a href="https://github.com/AbsentServices/DiscordBotAuth" class="action" target="_blank" rel="noopener noreferrer">EXECUTE &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cyber-card highlight" data-index="2" data-title="DiscordJsBot" data-stars="0" data-category="discord" data-gh-repo="AbsentServices/DiscordJsBot">
+                    <div>
+                        <a href="https://github.com/AbsentServices/DiscordJsBot" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">DiscordJsBot</a>
+                        <div class="card-desc">Customized instance implementation of Discord.js architecture.</div>
+                        <div class="card-telemetry gh-stats">GITHUB · DISCORD.JS</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">DISCORD BOT</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="DiscordJsBot" data-tag="DISCORD BOT" data-desc="Customized instance implementation of Discord.js architecture." data-url="https://github.com/AbsentServices/DiscordJsBot" data-cmd="git clone https://github.com/AbsentServices/DiscordJsBot.git">INSPECT</button>
+                            <a href="https://github.com/AbsentServices/DiscordJsBot" class="action" target="_blank" rel="noopener noreferrer">EXECUTE &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cyber-card" data-index="3" data-title="OSRS World Tracker" data-stars="0" data-category="osrs" data-gh-repo="AbsentServices/OSRS-World-Tracker">
+                    <div>
+                        <a href="https://github.com/AbsentServices/OSRS-World-Tracker" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">OSRS World Tracker</a>
+                        <div class="card-desc">Real-time tracking system for Old School RuneLite server metrics.</div>
+                        <div class="card-telemetry gh-stats">GITHUB · OSRS</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">WORLD TRACKER</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="OSRS World Tracker" data-tag="WORLD TRACKER" data-desc="Real-time tracking system for Old School RuneLite server metrics." data-url="https://github.com/AbsentServices/OSRS-World-Tracker" data-cmd="git clone https://github.com/AbsentServices/OSRS-World-Tracker.git">INSPECT</button>
+                            <a href="https://github.com/AbsentServices/OSRS-World-Tracker" class="action" target="_blank" rel="noopener noreferrer">EXECUTE &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cyber-card highlight" data-index="4" data-title="Clan Kick Protector" data-stars="0" data-category="osrs">
+                    <div>
+                        <a href="https://runelite.net/plugin-hub/show/clankickprotector" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">Clan Kick Protector</a>
+                        <div class="card-desc">Third-party RuneLite plugin providing safety protocol for clan management.</div>
+                        <div class="card-telemetry">PLUGIN HUB · RUNELITE</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">RUNELITE PLUGIN</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="Clan Kick Protector" data-tag="RUNELITE PLUGIN" data-desc="Third-party RuneLite plugin providing safety protocol for clan management." data-url="https://runelite.net/plugin-hub/show/clankickprotector" data-cmd="RuneLite Plugin Hub -> Clan Kick Protector">INSPECT</button>
+                            <a href="https://runelite.net/plugin-hub/show/clankickprotector" class="action" target="_blank" rel="noopener noreferrer">INSTALL &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cyber-card" data-index="5" data-title="Gatekeeper" data-stars="0" data-category="discord" data-gh-repo="AbsentServices/Gatekeeper">
+                    <div>
+                        <a href="https://github.com/AbsentServices/Gatekeeper" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">Gatekeeper</a>
+                        <div class="card-desc">Discord bot for managing and monitoring server access.</div>
+                        <div class="card-telemetry gh-stats">GITHUB · ACCESS BOT</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">DISCORD BOT</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="Gatekeeper" data-tag="DISCORD BOT" data-desc="Discord bot for managing and monitoring server access." data-url="https://github.com/AbsentServices/Gatekeeper" data-cmd="git clone https://github.com/AbsentServices/Gatekeeper.git">INSPECT</button>
+                            <a href="https://github.com/AbsentServices/Gatekeeper" class="action" target="_blank" rel="noopener noreferrer">EXECUTE &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="cyber-card" data-index="6" data-title="HTML Website" data-stars="0" data-category="web" data-gh-repo="AbsentServices/HTML-Website">
+                    <div>
+                        <a href="https://github.com/AbsentServices/HTML-Website" class="card-title card-title-link" target="_blank" rel="noopener noreferrer">HTML Website</a>
+                        <div class="card-desc">A clean, modern, dark-themed responsive website template built with Bootstrap 4, Font Awesome 5, and custom CSS. Designed specifically for gaming networks, Minecraft communities, digital marketplaces, and service platforms.</div>
+                        <div class="card-telemetry gh-stats">GITHUB · TEMPLATE</div>
+                    </div>
+                    <div class="card-meta">
+                        <span class="tag">HTML</span>
+                        <span class="card-meta-actions">
+                            <button type="button" class="btn-ghost" data-inspect data-title="HTML Website" data-tag="HTML" data-desc="Dark-themed responsive website template built with Bootstrap 4, Font Awesome 5, and custom CSS." data-url="https://github.com/AbsentServices/HTML-Website" data-cmd="git clone https://github.com/AbsentServices/HTML-Website.git">INSPECT</button>
+                            <a href="https://github.com/AbsentServices/HTML-Website" class="action" target="_blank" rel="noopener noreferrer">EXECUTE &gt;</a>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="empty-state" id="empty-state" style="display: none;">
+                    <p>00 MATCHES FOUND FOR CURRENT FILTER.</p>
+                    <button type="button" class="btn btn-secondary" id="reset-filters-btn">[RESET FILTERS]</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Source Available Strip -->
+        <section class="source-strip">
+            <div>
+                <div class="source-kicker">SOURCE AVAILABLE</div>
+                <p class="source-desc">More repositories, forks and experiments live on the organisation.</p>
+            </div>
+            <a href="https://github.com/orgs/AbsentServices/repositories" class="btn btn-primary" target="_blank" rel="noopener noreferrer">OPEN GITHUB &gt;</a>
+        </section>
+
+        <!-- Back Link -->
+        <div class="back-link-wrap">
+            <a href="index.html" class="back-link">&lt; BACK TO THE DIRECTORY</a>
+        </div>
+
+        <!-- Structured Footer -->
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand-mark">
+                        <span class="brand-box">A</span>
+                        <span>ABSENT/SERVICES</span>
+                    </a>
+                    <p>Open-source tooling, Discord infrastructure and dedicated game servers, engineered and maintained in the dark.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>DIRECTORY</h3>
+                    <ul>
+                        <li><a href="index.html">/ HOME</a></li>
+                        <li><a href="projects.html">/ PROJECTS</a></li>
+                        <li><a href="discord.html">/ DISCORD</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>NETWORK</h3>
+                    <ul>
+                        <li><a href="https://github.com/orgs/AbsentServices/repositories" target="_blank" rel="noopener noreferrer">/ GITHUB</a></li>
+                        <li><a href="https://discord.gg/SD5AsvPrZW" target="_blank" rel="noopener noreferrer">/ DISCORD</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; <span id="copyright-year">2026</span> <a href="index.html" class="footer-brand-link">ABSENT SERVICES</a></span>
+                <span class="footer-status"><span class="status-dot"></span> ALL SYSTEMS NOMINAL</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Quick-Inspect Modal -->
+    <div class="modal-backdrop" id="inspect-modal" role="dialog" aria-modal="true" aria-label="Repository quick inspect">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span id="inspect-tag">MODULE</span>
+                <button type="button" class="modal-close" data-close-modal>[ESC]</button>
+            </div>
+            <div class="modal-body">
+                <div class="card-title" id="inspect-title">Project</div>
+                <p class="card-desc" id="inspect-desc"></p>
+                <div class="inspect-note" id="inspect-cmd"></div>
+                <div class="inspect-actions">
+                    <button type="button" class="btn btn-secondary" id="inspect-copy-cmd" data-copy="">COPY COMMAND</button>
+                    <a href="#" class="btn btn-primary" id="inspect-link" target="_blank" rel="noopener noreferrer">OPEN TARGET &gt;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Command Switcher & Status Modals -->
+    <div class="modal-backdrop" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick command switcher">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span>root@absent:~$ quick_jump</span>
+                <button type="button" class="modal-close" data-close-modal>[ESC]</button>
+            </div>
+            <div class="modal-body">
+                <div class="cmd-input-row">
+                    <span class="search-prefix">&gt;</span>
+                    <input type="text" id="cmd-input" placeholder="Type projects, discord, rust...">
+                </div>
+                <ul class="cmd-list" id="cmd-results"></ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="status-modal" role="dialog" aria-modal="true" aria-label="System status readout">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span>SYS.STATUS // DIAGNOSTICS</span>
+                <button type="button" class="modal-close" data-close-modal>[ESC]</button>
+            </div>
+            <div class="modal-body">
+                <div class="status-rows">
+                    <div class="status-row" data-probe="github">
+                        <span>GITHUB REPOSITORIES (07)</span>
+                        <span class="status-ok">NOMINAL</span>
+                    </div>
+                    <div class="status-row" data-probe="discord">
+                        <span>DISCORD COMMUNITY RELAYS (03)</span>
+                        <span class="status-ok">ONLINE</span>
+                    </div>
+                    <div class="status-row" data-probe="rust">
+                        <span>GALAXY RUST PVE NODE</span>
+                        <span class="status-ok">OPERATIONAL</span>
+                    </div>
+                </div>
+                <div class="modal-footer-bar">
+                    <span id="status-checked-at">READY</span>
+                    <button type="button" class="btn-ghost" id="status-retest-btn">RE-TEST</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/network.js"></script>
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const searchInput = document.getElementById('project-search');
+        const sortSelect = document.getElementById('project-sort');
+        const gridEl = document.getElementById('project-grid');
+        const projectCards = Array.from(document.querySelectorAll('#project-grid .cyber-card'));
+        const emptyState = document.getElementById('empty-state');
+        const resetBtn = document.getElementById('reset-filters-btn');
+        const visibleCount = document.getElementById('visible-count');
+        let activeCategory = 'all';
+
+        function applyProjectFilters() {
+            const term = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+            const sortMode = sortSelect ? sortSelect.value : 'default';
+
+            const sorted = [...projectCards].sort((a, b) => {
+                if (sortMode === 'az') {
+                    return (a.dataset.title || '').localeCompare(b.dataset.title || '');
+                }
+                if (sortMode === 'stars') {
+                    return Number(b.dataset.stars || 0) - Number(a.dataset.stars || 0);
+                }
+                return Number(a.dataset.index || 0) - Number(b.dataset.index || 0);
+            });
+
+            sorted.forEach((card) => {
+                if (gridEl && emptyState) gridEl.insertBefore(card, emptyState);
+            });
+
+            let shown = 0;
+            sorted.forEach((card) => {
+                const cat = card.dataset.category;
+                const text = card.textContent.toLowerCase();
+                const matchesCat = activeCategory === 'all' || cat === activeCategory;
+                const matchesTerm = !term || text.includes(term);
+
+                if (matchesCat && matchesTerm) {
+                    card.style.display = 'flex';
+                    shown++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            if (emptyState) {
+                emptyState.style.display = shown === 0 ? 'block' : 'none';
+            }
+            if (visibleCount) {
+                visibleCount.textContent = String(shown).padStart(2, '0') + ' ENTRIES';
+            }
+        }
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+                activeCategory = btn.dataset.filter;
+                applyProjectFilters();
+            });
+        });
+
+        if (searchInput) searchInput.addEventListener('input', applyProjectFilters);
+        if (sortSelect) sortSelect.addEventListener('change', applyProjectFilters);
+
+        if (resetBtn) {
+            resetBtn.addEventListener('click', () => {
+                activeCategory = 'all';
+                filterButtons.forEach((b) => b.classList.toggle('active', b.dataset.filter === 'all'));
+                if (searchInput) searchInput.value = '';
+                if (sortSelect) sortSelect.value = 'default';
+                applyProjectFilters();
+            });
+        }
+    </script>
+</body>
+</html>
